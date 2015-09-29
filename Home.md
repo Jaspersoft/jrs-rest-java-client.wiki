@@ -1,1 +1,1 @@
-# Welcome!
+The REST Client wiki page.
